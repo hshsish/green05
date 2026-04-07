@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSUserNotificationAlertStyle</key>
+	<string>alert</string>
+	<key>SUserNotificationsUsageDescription</key>
+	<string>Разрешите уведомления, чтобы будильник работал</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Florida Vibes by Turbologo.otf</string>
+	</array>
+</dict>
+</plist>
